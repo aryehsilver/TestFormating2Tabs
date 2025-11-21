@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TestFormating2Tabs/TestFormating2Tabs.Client/TestFormating2Tabs.Client.csproj" />
+  <Project Path="TestFormating2Tabs/TestFormating2Tabs/TestFormating2Tabs.csproj" />
+</Solution>
